@@ -1,0 +1,12 @@
+{
+ "lab": {
+  "loopStart": 0.25,
+  "loopEnd": 111.0183,
+  "bpm": 103.99,
+  "bars": 48,
+  "take": "lab_candy",
+  "lufs": -16.4,
+  "median": -19.2,
+  "src": "assets/music/lab.mp3"
+ }
+}

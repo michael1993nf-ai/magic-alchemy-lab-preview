@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1d1626">
+<title>Magic Alchemy Lab</title>
+<link rel="stylesheet" href="styles.css">
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+<div id="app" class="booting">
+  <div id="bg"></div>
+  <header id="top">
+    <div id="bar">
+      <button id="btn-orders" class="pill" data-sfx="ui"><span class="pill-ico"></span><span id="progress-text"></span></button>
+      <div class="bar-right">
+        <button id="btn-codex" class="round" data-sfx="ui"><span class="ico ico-book"></span><span class="badge" hidden></span></button>
+        <button id="btn-settings" class="round" data-sfx="ui"><span class="ico ico-gear"></span></button>
+      </div>
+    </div>
+    <section id="order" class="paper"></section>
+  </header>
+  <main id="stage-wrap">
+    <div id="slots">
+      <button class="slot" data-kind="seed"><span class="slot-cap" data-t="ui.slot_seed"></span></button>
+      <span class="slot-plus">+</span>
+      <button class="slot" data-kind="magic"><span class="slot-cap" data-t="ui.slot_magic"></span></button>
+      <span class="slot-plus plus2">+</span>
+      <button class="slot" data-kind="magic2"><span class="slot-cap" data-t="ui.slot_magic2"></span></button>
+    </div>
+    <button id="brew" disabled></button>
+    <div id="hint" hidden></div>
+  </main>
+  <footer id="tray">
+    <div class="shelf seeds"><div class="shelf-cap" data-t="mat.kind.seed"></div><div class="cards"></div></div>
+    <div class="shelf magic"><div class="shelf-cap" data-t="mat.kind.magic"></div><div class="cards"></div></div>
+  </footer>
+  <canvas id="stage"></canvas>
+  <div id="ribbon" hidden></div>
+  <section id="verdict" hidden></section>
+  <div id="drag-layer"></div>
+  <div id="modal" hidden><div class="modal-card"></div></div>
+  <div id="skip" hidden></div>
+  <div id="boot"><div class="boot-pot"></div></div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

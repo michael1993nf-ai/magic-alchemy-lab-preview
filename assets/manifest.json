@@ -1,0 +1,8925 @@
+{
+ "bg": {
+  "bg_landscape": {
+   "h": 1152,
+   "src": "assets/bg/bg_landscape.webp",
+   "w": 2048
+  },
+  "bg_portrait": {
+   "h": 2048,
+   "src": "assets/bg/bg_portrait.webp",
+   "w": 1152
+  }
+ },
+ "clients": {
+  "astronomer": {
+   "h": 439,
+   "src": "assets/client/astronomer.webp",
+   "w": 440
+  },
+  "catlady": {
+   "h": 440,
+   "src": "assets/client/catlady.webp",
+   "w": 424
+  },
+  "courier": {
+   "h": 440,
+   "src": "assets/client/courier.webp",
+   "w": 405
+  },
+  "curtain": {
+   "h": 440,
+   "src": "assets/client/curtain.webp",
+   "w": 421
+  },
+  "granny": {
+   "h": 440,
+   "src": "assets/client/granny.webp",
+   "w": 408
+  },
+  "grill": {
+   "h": 417,
+   "src": "assets/client/grill.webp",
+   "w": 440
+  },
+  "icecream": {
+   "h": 440,
+   "src": "assets/client/icecream.webp",
+   "w": 428
+  },
+  "lulu": {
+   "h": 440,
+   "src": "assets/client/lulu.webp",
+   "w": 409
+  },
+  "party": {
+   "h": 440,
+   "src": "assets/client/party.webp",
+   "w": 422
+  },
+  "polar": {
+   "h": 440,
+   "src": "assets/client/polar.webp",
+   "w": 417
+  },
+  "postmaster": {
+   "h": 440,
+   "src": "assets/client/postmaster.webp",
+   "w": 428
+  },
+  "watchman": {
+   "h": 440,
+   "src": "assets/client/watchman.webp",
+   "w": 439
+  }
+ },
+ "clients_happy": {
+  "astronomer": {
+   "h": 439,
+   "src": "assets/client_happy/astronomer.webp",
+   "w": 440
+  },
+  "catlady": {
+   "h": 440,
+   "src": "assets/client_happy/catlady.webp",
+   "w": 425
+  },
+  "courier": {
+   "h": 440,
+   "src": "assets/client_happy/courier.webp",
+   "w": 406
+  },
+  "curtain": {
+   "h": 440,
+   "src": "assets/client_happy/curtain.webp",
+   "w": 420
+  },
+  "granny": {
+   "h": 440,
+   "src": "assets/client_happy/granny.webp",
+   "w": 408
+  },
+  "grill": {
+   "h": 417,
+   "src": "assets/client_happy/grill.webp",
+   "w": 440
+  },
+  "icecream": {
+   "h": 440,
+   "src": "assets/client_happy/icecream.webp",
+   "w": 428
+  },
+  "lulu": {
+   "h": 440,
+   "src": "assets/client_happy/lulu.webp",
+   "w": 409
+  },
+  "party": {
+   "h": 440,
+   "src": "assets/client_happy/party.webp",
+   "w": 423
+  },
+  "polar": {
+   "h": 440,
+   "src": "assets/client_happy/polar.webp",
+   "w": 416
+  },
+  "postmaster": {
+   "h": 440,
+   "src": "assets/client_happy/postmaster.webp",
+   "w": 431
+  },
+  "watchman": {
+   "h": 440,
+   "src": "assets/client_happy/watchman.webp",
+   "w": 439
+  }
+ },
+ "clients_upset": {
+  "astronomer": {
+   "h": 439,
+   "src": "assets/client_upset/astronomer.webp",
+   "w": 440
+  },
+  "catlady": {
+   "h": 440,
+   "src": "assets/client_upset/catlady.webp",
+   "w": 424
+  },
+  "courier": {
+   "h": 440,
+   "src": "assets/client_upset/courier.webp",
+   "w": 406
+  },
+  "curtain": {
+   "h": 440,
+   "src": "assets/client_upset/curtain.webp",
+   "w": 424
+  },
+  "granny": {
+   "h": 440,
+   "src": "assets/client_upset/granny.webp",
+   "w": 408
+  },
+  "grill": {
+   "h": 417,
+   "src": "assets/client_upset/grill.webp",
+   "w": 440
+  },
+  "icecream": {
+   "h": 440,
+   "src": "assets/client_upset/icecream.webp",
+   "w": 428
+  },
+  "lulu": {
+   "h": 440,
+   "src": "assets/client_upset/lulu.webp",
+   "w": 409
+  },
+  "party": {
+   "h": 440,
+   "src": "assets/client_upset/party.webp",
+   "w": 419
+  },
+  "polar": {
+   "h": 440,
+   "src": "assets/client_upset/polar.webp",
+   "w": 416
+  },
+  "postmaster": {
+   "h": 440,
+   "src": "assets/client_upset/postmaster.webp",
+   "w": 431
+  },
+  "watchman": {
+   "h": 440,
+   "src": "assets/client_upset/watchman.webp",
+   "w": 438
+  }
+ },
+ "creatures": {
+  "blazegriffin": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 225.6,
+    "ay": 452.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 459,
+    "foot": 0.4,
+    "fw": 481,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blazegriffin_cheer.webp"
+   },
+   "idle": {
+    "ax": 217.5,
+    "ay": 451.1,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 457,
+    "foot": -0.1,
+    "fw": 418,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blazegriffin_idle.webp"
+   },
+   "oops": {
+    "ax": 212.8,
+    "ay": 442.6,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 448,
+    "foot": -0.6,
+    "fw": 422,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blazegriffin_oops.webp"
+   },
+   "sig": {
+    "ax": 256.0,
+    "ay": 445.0,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "takeoff",
+     "3": "fire",
+     "4": "flap",
+     "5": "land"
+    },
+    "fh": 451,
+    "foot": -0.0,
+    "fw": 580,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/blazegriffin_sig.webp"
+   },
+   "thumb": "assets/creatures/blazegriffin_thumb.webp"
+  },
+  "blizzardseal": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 319.1,
+    "ay": 525.9,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 534,
+    "foot": 0.1,
+    "fw": 701,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blizzardseal_cheer.webp"
+   },
+   "idle": {
+    "ax": 324.1,
+    "ay": 458.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 467,
+    "foot": 0.5,
+    "fw": 719,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blizzardseal_idle.webp"
+   },
+   "oops": {
+    "ax": 325.5,
+    "ay": 456.1,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 473,
+    "foot": 0.9,
+    "fw": 679,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blizzardseal_oops.webp"
+   },
+   "sig": {
+    "ax": 324.3,
+    "ay": 550.0,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "zap",
+     "3": "shout",
+     "4": "frost"
+    },
+    "fh": 558,
+    "foot": -0.0,
+    "fw": 721,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/blizzardseal_sig.webp"
+   },
+   "thumb": "assets/creatures/blizzardseal_thumb.webp"
+  },
+  "bloomgoo": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 216.8,
+    "ay": 471.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 477,
+    "foot": -0.3,
+    "fw": 452,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomgoo_cheer.webp"
+   },
+   "idle": {
+    "ax": 210.1,
+    "ay": 451.7,
+    "cols": 3,
+    "dur": [
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667
+    ],
+    "fh": 458,
+    "foot": 0.3,
+    "fw": 428,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomgoo_idle.webp"
+   },
+   "oops": {
+    "ax": 208.1,
+    "ay": 446.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 452,
+    "foot": -0.4,
+    "fw": 422,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomgoo_oops.webp"
+   },
+   "sig": {
+    "ax": 265.1,
+    "ay": 470.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.26,
+     0.4,
+     0.3,
+     0.34,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "bloom",
+     "3": "petals"
+    },
+    "fh": 477,
+    "foot": 0.1,
+    "fw": 535,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/bloomgoo_sig.webp"
+   },
+   "thumb": "assets/creatures/bloomgoo_thumb.webp"
+  },
+  "bloomhummer": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 230.0,
+    "ay": 457.7,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 465,
+    "foot": 0.3,
+    "fw": 534,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomhummer_cheer.webp"
+   },
+   "idle": {
+    "ax": 239.4,
+    "ay": 447.4,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 455,
+    "foot": -0.4,
+    "fw": 530,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomhummer_idle.webp"
+   },
+   "oops": {
+    "ax": 232.1,
+    "ay": 429.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 443,
+    "foot": -0.4,
+    "fw": 505,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomhummer_oops.webp"
+   },
+   "sig": {
+    "ax": 230.5,
+    "ay": 437.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "petals",
+     "6": "land"
+    },
+    "fh": 458,
+    "foot": 0.2,
+    "fw": 536,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/bloomhummer_sig.webp"
+   },
+   "thumb": "assets/creatures/bloomhummer_thumb.webp"
+  },
+  "bloomlion": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 271.7,
+    "ay": 470.7,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 477,
+    "foot": 0.3,
+    "fw": 546,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomlion_cheer.webp"
+   },
+   "idle": {
+    "ax": 246.2,
+    "ay": 445.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 451,
+    "foot": -0.5,
+    "fw": 447,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomlion_idle.webp"
+   },
+   "oops": {
+    "ax": 253.1,
+    "ay": 444.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 451,
+    "foot": 0.7,
+    "fw": 458,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomlion_oops.webp"
+   },
+   "sig": {
+    "ax": 273.7,
+    "ay": 465.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "petals"
+    },
+    "fh": 472,
+    "foot": -0.3,
+    "fw": 502,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/bloomlion_sig.webp"
+   },
+   "thumb": "assets/creatures/bloomlion_thumb.webp"
+  },
+  "bloompiggy": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 340.2,
+    "ay": 528.7,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 538,
+    "foot": 0.3,
+    "fw": 686,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloompiggy_cheer.webp"
+   },
+   "idle": {
+    "ax": 320.8,
+    "ay": 476.7,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 484,
+    "foot": -0.7,
+    "fw": 587,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloompiggy_idle.webp"
+   },
+   "oops": {
+    "ax": 304.2,
+    "ay": 467.0,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 474,
+    "foot": -0.0,
+    "fw": 583,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloompiggy_oops.webp"
+   },
+   "sig": {
+    "ax": 301.7,
+    "ay": 509.2,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "petals",
+     "6": "stomp"
+    },
+    "fh": 561,
+    "foot": -0.2,
+    "fw": 608,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/bloompiggy_sig.webp"
+   },
+   "thumb": "assets/creatures/bloompiggy_thumb.webp"
+  },
+  "bloomsnail": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 233.9,
+    "ay": 509.0,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 516,
+    "foot": -0.0,
+    "fw": 518,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomsnail_cheer.webp"
+   },
+   "idle": {
+    "ax": 228.8,
+    "ay": 452.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 459,
+    "foot": 0.0,
+    "fw": 474,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomsnail_idle.webp"
+   },
+   "oops": {
+    "ax": 281.5,
+    "ay": 444.9,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 452,
+    "foot": 0.1,
+    "fw": 534,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bloomsnail_oops.webp"
+   },
+   "sig": {
+    "ax": 268.8,
+    "ay": 480.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "bloom",
+     "3": "petals"
+    },
+    "fh": 488,
+    "foot": -0.1,
+    "fw": 563,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/bloomsnail_sig.webp"
+   },
+   "thumb": "assets/creatures/bloomsnail_thumb.webp"
+  },
+  "blossomcone": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 200.4,
+    "ay": 448.4,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 454,
+    "foot": -0.4,
+    "fw": 395,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blossomcone_cheer.webp"
+   },
+   "idle": {
+    "ax": 171.8,
+    "ay": 448.1,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 454,
+    "foot": -0.1,
+    "fw": 333,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blossomcone_idle.webp"
+   },
+   "oops": {
+    "ax": 159.2,
+    "ay": 441.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 448,
+    "foot": 0.2,
+    "fw": 343,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/blossomcone_oops.webp"
+   },
+   "sig": {
+    "ax": 212.1,
+    "ay": 456.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "petals",
+     "3": "frost"
+    },
+    "fh": 462,
+    "foot": -0.1,
+    "fw": 422,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/blossomcone_sig.webp"
+   },
+   "thumb": "assets/creatures/blossomcone_thumb.webp"
+  },
+  "budhedgehog": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 246.3,
+    "ay": 464.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 471,
+    "foot": 0.8,
+    "fw": 428,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/budhedgehog_cheer.webp"
+   },
+   "idle": {
+    "ax": 241.6,
+    "ay": 454.7,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 461,
+    "foot": -0.7,
+    "fw": 417,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/budhedgehog_idle.webp"
+   },
+   "oops": {
+    "ax": 236.1,
+    "ay": 445.2,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 451,
+    "foot": -0.2,
+    "fw": 428,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/budhedgehog_oops.webp"
+   },
+   "sig": {
+    "ax": 263.4,
+    "ay": 467.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "petals"
+    },
+    "fh": 474,
+    "foot": 0.5,
+    "fw": 497,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/budhedgehog_sig.webp"
+   },
+   "thumb": "assets/creatures/budhedgehog_thumb.webp"
+  },
+  "bulblamb": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 160.9,
+    "ay": 460.1,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 466,
+    "foot": -0.1,
+    "fw": 380,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bulblamb_cheer.webp"
+   },
+   "idle": {
+    "ax": 161.5,
+    "ay": 449.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 456,
+    "foot": 0.5,
+    "fw": 364,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bulblamb_idle.webp"
+   },
+   "oops": {
+    "ax": 141.3,
+    "ay": 453.2,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 459,
+    "foot": -0.2,
+    "fw": 339,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/bulblamb_oops.webp"
+   },
+   "sig": {
+    "ax": 208.6,
+    "ay": 453.7,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "zap"
+    },
+    "fh": 460,
+    "foot": 0.3,
+    "fw": 454,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/bulblamb_sig.webp"
+   },
+   "thumb": "assets/creatures/bulblamb_thumb.webp"
+  },
+  "candleslime": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 242.4,
+    "ay": 484.9,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 491,
+    "foot": 0.1,
+    "fw": 472,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/candleslime_cheer.webp"
+   },
+   "idle": {
+    "ax": 198.0,
+    "ay": 446.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 453,
+    "foot": 0.5,
+    "fw": 394,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/candleslime_idle.webp"
+   },
+   "oops": {
+    "ax": 202.7,
+    "ay": 444.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 450,
+    "foot": -0.3,
+    "fw": 407,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/candleslime_oops.webp"
+   },
+   "sig": {
+    "ax": 196.4,
+    "ay": 499.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak"
+    },
+    "fh": 506,
+    "foot": 0.7,
+    "fw": 404,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/candleslime_sig.webp"
+   },
+   "thumb": "assets/creatures/candleslime_thumb.webp"
+  },
+  "cheerpom": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 246.5,
+    "ay": 485.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 493,
+    "foot": 0.4,
+    "fw": 489,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/cheerpom_cheer.webp"
+   },
+   "idle": {
+    "ax": 206.1,
+    "ay": 458.3,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 464,
+    "foot": -0.3,
+    "fw": 428,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/cheerpom_idle.webp"
+   },
+   "oops": {
+    "ax": 206.5,
+    "ay": 433.7,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 440,
+    "foot": 0.3,
+    "fw": 423,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/cheerpom_oops.webp"
+   },
+   "sig": {
+    "ax": 261.3,
+    "ay": 446.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "shout",
+     "3": "zap",
+     "5": "petals"
+    },
+    "fh": 502,
+    "foot": -0.3,
+    "fw": 535,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/cheerpom_sig.webp"
+   },
+   "thumb": "assets/creatures/cheerpom_thumb.webp"
+  },
+  "crackerraccoon": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 178.1,
+    "ay": 475.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 482,
+    "foot": 0.8,
+    "fw": 466,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/crackerraccoon_cheer.webp"
+   },
+   "idle": {
+    "ax": 167.5,
+    "ay": 449.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 456,
+    "foot": 0.5,
+    "fw": 505,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/crackerraccoon_idle.webp"
+   },
+   "oops": {
+    "ax": 157.5,
+    "ay": 452.9,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 459,
+    "foot": 0.1,
+    "fw": 456,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/crackerraccoon_oops.webp"
+   },
+   "sig": {
+    "ax": 187.6,
+    "ay": 476.7,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "fire",
+     "4": "zap",
+     "5": "smoke"
+    },
+    "fh": 483,
+    "foot": 0.3,
+    "fw": 509,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/crackerraccoon_sig.webp"
+   },
+   "thumb": "assets/creatures/crackerraccoon_thumb.webp"
+  },
+  "dandelion": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 233.1,
+    "ay": 482.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 488,
+    "foot": -1.2,
+    "fw": 458,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/dandelion_cheer.webp"
+   },
+   "idle": {
+    "ax": 209.2,
+    "ay": 450.5,
+    "cols": 3,
+    "dur": [
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667
+    ],
+    "fh": 457,
+    "foot": 0.5,
+    "fw": 425,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/dandelion_idle.webp"
+   },
+   "oops": {
+    "ax": 212.4,
+    "ay": 452.2,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 459,
+    "foot": -0.2,
+    "fw": 426,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/dandelion_oops.webp"
+   },
+   "sig": {
+    "ax": 254.8,
+    "ay": 477.4,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.24,
+     0.24,
+     0.3,
+     0.4,
+     0.3,
+     0.26,
+     0.14
+    ],
+    "events": {
+     "3": "sneeze"
+    },
+    "fh": 484,
+    "foot": -0.4,
+    "fw": 522,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/dandelion_sig.webp"
+   },
+   "thumb": "assets/creatures/dandelion_thumb.webp"
+  },
+  "ember": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 224.0,
+    "ay": 502.5,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 511,
+    "foot": -0.5,
+    "fw": 448,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/ember_cheer.webp"
+   },
+   "idle": {
+    "ax": 235.7,
+    "ay": 477.6,
+    "cols": 3,
+    "dur": [
+     0.125,
+     0.125,
+     0.125,
+     0.125,
+     0.125,
+     0.125
+    ],
+    "fh": 484,
+    "foot": 0.4,
+    "fw": 473,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/ember_idle.webp"
+   },
+   "oops": {
+    "ax": 213.5,
+    "ay": 468.6,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 475,
+    "foot": 0.4,
+    "fw": 427,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/ember_oops.webp"
+   },
+   "sig": {
+    "ax": 260.1,
+    "ay": 517.2,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.22,
+     0.3,
+     0.34,
+     0.18,
+     0.32,
+     0.16,
+     0.12
+    ],
+    "events": {
+     "2": "glow",
+     "3": "fire",
+     "5": "smoke"
+    },
+    "fh": 524,
+    "foot": 0.8,
+    "fw": 522,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/ember_sig.webp"
+   },
+   "thumb": "assets/creatures/ember_thumb.webp"
+  },
+  "fireflyjelly": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 266.7,
+    "ay": 487.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 494,
+    "foot": -0.3,
+    "fw": 529,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/fireflyjelly_cheer.webp"
+   },
+   "idle": {
+    "ax": 243.5,
+    "ay": 446.2,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 454,
+    "foot": -0.2,
+    "fw": 553,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/fireflyjelly_idle.webp"
+   },
+   "oops": {
+    "ax": 252.2,
+    "ay": 435.5,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 442,
+    "foot": -0.5,
+    "fw": 509,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/fireflyjelly_oops.webp"
+   },
+   "sig": {
+    "ax": 286.3,
+    "ay": 484.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "glow",
+     "6": "land"
+    },
+    "fh": 518,
+    "foot": 0.4,
+    "fw": 650,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/fireflyjelly_sig.webp"
+   },
+   "thumb": "assets/creatures/fireflyjelly_thumb.webp"
+  },
+  "firerose": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 220.6,
+    "ay": 487.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 493,
+    "foot": -0.3,
+    "fw": 454,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/firerose_cheer.webp"
+   },
+   "idle": {
+    "ax": 190.1,
+    "ay": 448.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 454,
+    "foot": 0.0,
+    "fw": 405,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/firerose_idle.webp"
+   },
+   "oops": {
+    "ax": 208.2,
+    "ay": 461.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 467,
+    "foot": -0.3,
+    "fw": 410,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/firerose_oops.webp"
+   },
+   "sig": {
+    "ax": 233.1,
+    "ay": 487.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "fire",
+     "4": "petals"
+    },
+    "fh": 496,
+    "foot": 0.4,
+    "fw": 483,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/firerose_sig.webp"
+   },
+   "thumb": "assets/creatures/firerose_thumb.webp"
+  },
+  "flametail": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 228.2,
+    "ay": 503.5,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 514,
+    "foot": 0.5,
+    "fw": 566,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/flametail_cheer.webp"
+   },
+   "idle": {
+    "ax": 199.5,
+    "ay": 456.3,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 463,
+    "foot": -0.3,
+    "fw": 543,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/flametail_idle.webp"
+   },
+   "oops": {
+    "ax": 212.1,
+    "ay": 472.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 479,
+    "foot": -0.3,
+    "fw": 526,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/flametail_oops.webp"
+   },
+   "sig": {
+    "ax": 306.5,
+    "ay": 468.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.32,
+     0.22,
+     0.26,
+     0.34,
+     0.2,
+     0.36,
+     0.14
+    ],
+    "events": {
+     "1": "glow",
+     "4": "fire",
+     "5": "smoke"
+    },
+    "fh": 476,
+    "foot": 0.4,
+    "fw": 671,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/flametail_sig.webp"
+   },
+   "thumb": "assets/creatures/flametail_thumb.webp"
+  },
+  "flan": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 251.6,
+    "ay": 483.0,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 490,
+    "foot": 0.0,
+    "fw": 519,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/flan_cheer.webp"
+   },
+   "idle": {
+    "ax": 289.7,
+    "ay": 479.6,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "fh": 487,
+    "foot": 0.4,
+    "fw": 513,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/flan_idle.webp"
+   },
+   "oops": {
+    "ax": 294.8,
+    "ay": 438.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 468,
+    "foot": -0.3,
+    "fw": 545,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/flan_oops.webp"
+   },
+   "sig": {
+    "ax": 308.0,
+    "ay": 497.0,
+    "cols": 4,
+    "dur": [
+     0.1,
+     0.18,
+     0.12,
+     0.14,
+     0.22,
+     0.26,
+     0.16,
+     0.12
+    ],
+    "events": {
+     "2": "takeoff",
+     "3": "flap",
+     "4": "flap",
+     "6": "land"
+    },
+    "fh": 504,
+    "foot": 1.0,
+    "fw": 560,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/flan_sig.webp"
+   },
+   "thumb": "assets/creatures/flan_thumb.webp"
+  },
+  "frostbutterfly": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 237.3,
+    "ay": 474.8,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 481,
+    "foot": 0.2,
+    "fw": 482,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostbutterfly_cheer.webp"
+   },
+   "idle": {
+    "ax": 251.3,
+    "ay": 466.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 473,
+    "foot": 0.0,
+    "fw": 504,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostbutterfly_idle.webp"
+   },
+   "oops": {
+    "ax": 247.1,
+    "ay": 429.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 437,
+    "foot": -0.4,
+    "fw": 488,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostbutterfly_oops.webp"
+   },
+   "sig": {
+    "ax": 263.8,
+    "ay": 479.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "4": "frost",
+     "5": "land"
+    },
+    "fh": 487,
+    "foot": -0.5,
+    "fw": 545,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostbutterfly_sig.webp"
+   },
+   "thumb": "assets/creatures/frostbutterfly_thumb.webp"
+  },
+  "frostglider": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 86.6,
+    "ay": 444.4,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 450,
+    "foot": -0.4,
+    "fw": 429,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostglider_cheer.webp"
+   },
+   "idle": {
+    "ax": 105.7,
+    "ay": 447.2,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 453,
+    "foot": -0.2,
+    "fw": 467,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostglider_idle.webp"
+   },
+   "oops": {
+    "ax": 86.9,
+    "ay": 435.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 441,
+    "foot": -0.4,
+    "fw": 417,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostglider_oops.webp"
+   },
+   "sig": {
+    "ax": 212.6,
+    "ay": 434.7,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "4": "frost",
+     "5": "land"
+    },
+    "fh": 440,
+    "foot": -0.7,
+    "fw": 556,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostglider_sig.webp"
+   },
+   "thumb": "assets/creatures/frostglider_thumb.webp"
+  },
+  "frostgoo": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 323.6,
+    "ay": 510.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 518,
+    "foot": -0.3,
+    "fw": 670,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostgoo_cheer.webp"
+   },
+   "idle": {
+    "ax": 319.0,
+    "ay": 448.0,
+    "cols": 3,
+    "dur": [
+     0.1111,
+     0.1111,
+     0.1111,
+     0.1111,
+     0.1111,
+     0.1111
+    ],
+    "fh": 457,
+    "foot": 1.0,
+    "fw": 657,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostgoo_idle.webp"
+   },
+   "oops": {
+    "ax": 314.8,
+    "ay": 454.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 462,
+    "foot": -0.3,
+    "fw": 665,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostgoo_oops.webp"
+   },
+   "sig": {
+    "ax": 320.8,
+    "ay": 561.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.2,
+     0.5,
+     0.22,
+     0.2,
+     0.3,
+     0.14
+    ],
+    "events": {
+     "2": "freeze",
+     "3": "frozen",
+     "5": "shatter"
+    },
+    "fh": 609,
+    "foot": -0.9,
+    "fw": 667,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostgoo_sig.webp"
+   },
+   "thumb": "assets/creatures/frostgoo_thumb.webp"
+  },
+  "frostkoala": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 231.8,
+    "ay": 477.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 484,
+    "foot": 0.4,
+    "fw": 471,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostkoala_cheer.webp"
+   },
+   "idle": {
+    "ax": 232.3,
+    "ay": 448.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 455,
+    "foot": 0.5,
+    "fw": 420,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostkoala_idle.webp"
+   },
+   "oops": {
+    "ax": 213.2,
+    "ay": 450.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 456,
+    "foot": -0.3,
+    "fw": 411,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostkoala_oops.webp"
+   },
+   "sig": {
+    "ax": 239.0,
+    "ay": 467.0,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "bloom",
+     "3": "petals",
+     "5": "frost"
+    },
+    "fh": 473,
+    "foot": 0.0,
+    "fw": 462,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostkoala_sig.webp"
+   },
+   "thumb": "assets/creatures/frostkoala_thumb.webp"
+  },
+  "frostpangolin": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 284.6,
+    "ay": 463.0,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 469,
+    "foot": -0.0,
+    "fw": 482,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpangolin_cheer.webp"
+   },
+   "idle": {
+    "ax": 256.5,
+    "ay": 452.9,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 459,
+    "foot": 0.1,
+    "fw": 441,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpangolin_idle.webp"
+   },
+   "oops": {
+    "ax": 249.9,
+    "ay": 450.1,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 457,
+    "foot": 0.9,
+    "fw": 470,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpangolin_oops.webp"
+   },
+   "sig": {
+    "ax": 259.7,
+    "ay": 457.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak",
+     "4": "frost"
+    },
+    "fh": 464,
+    "foot": 0.4,
+    "fw": 494,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostpangolin_sig.webp"
+   },
+   "thumb": "assets/creatures/frostpangolin_thumb.webp"
+  },
+  "frostpuff": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 197.0,
+    "ay": 472.1,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 478,
+    "foot": -0.1,
+    "fw": 405,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpuff_cheer.webp"
+   },
+   "idle": {
+    "ax": 152.7,
+    "ay": 449.4,
+    "cols": 3,
+    "dur": [
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2,
+     0.2
+    ],
+    "fh": 456,
+    "foot": 0.6,
+    "fw": 305,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpuff_idle.webp"
+   },
+   "oops": {
+    "ax": 188.6,
+    "ay": 444.9,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 451,
+    "foot": 0.1,
+    "fw": 380,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpuff_oops.webp"
+   },
+   "sig": {
+    "ax": 175.9,
+    "ay": 449.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.24,
+     0.26,
+     0.3,
+     0.3,
+     0.22,
+     0.3,
+     0.14
+    ],
+    "events": {
+     "3": "frost",
+     "4": "frost"
+    },
+    "fh": 459,
+    "foot": 0.1,
+    "fw": 471,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostpuff_sig.webp"
+   },
+   "thumb": "assets/creatures/frostpuff_thumb.webp"
+  },
+  "frostpuffin": {
+   "bodyH": 412,
+   "cheer": {
+    "ax": 236.4,
+    "ay": 418.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 425,
+    "foot": 0.4,
+    "fw": 489,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpuffin_cheer.webp"
+   },
+   "idle": {
+    "ax": 248.8,
+    "ay": 419.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 428,
+    "foot": 0.0,
+    "fw": 505,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpuffin_idle.webp"
+   },
+   "oops": {
+    "ax": 212.0,
+    "ay": 420.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 427,
+    "foot": 0.2,
+    "fw": 437,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/frostpuffin_oops.webp"
+   },
+   "sig": {
+    "ax": 243.8,
+    "ay": 424.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "takeoff",
+     "3": "flap",
+     "4": "frost",
+     "5": "stomp"
+    },
+    "fh": 431,
+    "foot": -0.6,
+    "fw": 530,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/frostpuffin_sig.webp"
+   },
+   "thumb": "assets/creatures/frostpuffin_thumb.webp"
+  },
+  "gargoyle": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 269.0,
+    "ay": 510.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 518,
+    "foot": -0.2,
+    "fw": 589,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/gargoyle_cheer.webp"
+   },
+   "idle": {
+    "ax": 264.5,
+    "ay": 466.4,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 474,
+    "foot": 0.6,
+    "fw": 567,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/gargoyle_idle.webp"
+   },
+   "oops": {
+    "ax": 256.3,
+    "ay": 448.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 455,
+    "foot": -0.3,
+    "fw": 573,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/gargoyle_oops.webp"
+   },
+   "sig": {
+    "ax": 308.3,
+    "ay": 524.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "takeoff",
+     "3": "flap",
+     "5": "stomp"
+    },
+    "fh": 604,
+    "foot": -0.5,
+    "fw": 669,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/gargoyle_sig.webp"
+   },
+   "thumb": "assets/creatures/gargoyle_thumb.webp"
+  },
+  "geodecrab": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 266.6,
+    "ay": 466.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 473,
+    "foot": -0.6,
+    "fw": 569,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/geodecrab_cheer.webp"
+   },
+   "idle": {
+    "ax": 225.1,
+    "ay": 447.7,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 455,
+    "foot": 0.3,
+    "fw": 565,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/geodecrab_idle.webp"
+   },
+   "oops": {
+    "ax": 268.1,
+    "ay": 448.5,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 455,
+    "foot": 0.5,
+    "fw": 609,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/geodecrab_oops.webp"
+   },
+   "sig": {
+    "ax": 415.6,
+    "ay": 471.4,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "freeze",
+     "3": "frozen",
+     "4": "frost",
+     "5": "shatter"
+    },
+    "fh": 478,
+    "foot": -0.4,
+    "fw": 720,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/geodecrab_sig.webp"
+   },
+   "thumb": "assets/creatures/geodecrab_thumb.webp"
+  },
+  "glowmanta": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 402.2,
+    "ay": 489.1,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 497,
+    "foot": 0.9,
+    "fw": 540,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmanta_cheer.webp"
+   },
+   "idle": {
+    "ax": 415.3,
+    "ay": 481.2,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 489,
+    "foot": 0.8,
+    "fw": 533,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmanta_idle.webp"
+   },
+   "oops": {
+    "ax": 419.6,
+    "ay": 430.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 438,
+    "foot": 0.2,
+    "fw": 515,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmanta_oops.webp"
+   },
+   "sig": {
+    "ax": 426.8,
+    "ay": 480.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "glow",
+     "4": "glow_peak",
+     "6": "land"
+    },
+    "fh": 487,
+    "foot": 0.7,
+    "fw": 549,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/glowmanta_sig.webp"
+   },
+   "thumb": "assets/creatures/glowmanta_thumb.webp"
+  },
+  "glowmochi": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 239.1,
+    "ay": 478.0,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 485,
+    "foot": 0.0,
+    "fw": 485,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmochi_cheer.webp"
+   },
+   "idle": {
+    "ax": 239.1,
+    "ay": 463.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 470,
+    "foot": -0.0,
+    "fw": 484,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmochi_idle.webp"
+   },
+   "oops": {
+    "ax": 228.1,
+    "ay": 454.6,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 461,
+    "foot": 0.4,
+    "fw": 471,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmochi_oops.webp"
+   },
+   "sig": {
+    "ax": 238.2,
+    "ay": 465.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak",
+     "4": "frost"
+    },
+    "fh": 472,
+    "foot": 0.1,
+    "fw": 480,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/glowmochi_sig.webp"
+   },
+   "thumb": "assets/creatures/glowmochi_thumb.webp"
+  },
+  "glowmoth": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 296.9,
+    "ay": 471.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 479,
+    "foot": 0.4,
+    "fw": 581,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmoth_cheer.webp"
+   },
+   "idle": {
+    "ax": 260.7,
+    "ay": 451.1,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 459,
+    "foot": -0.1,
+    "fw": 600,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmoth_idle.webp"
+   },
+   "oops": {
+    "ax": 257.1,
+    "ay": 430.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 455,
+    "foot": -0.4,
+    "fw": 579,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowmoth_oops.webp"
+   },
+   "sig": {
+    "ax": 297.8,
+    "ay": 483.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "glow",
+     "6": "land"
+    },
+    "fh": 491,
+    "foot": -0.5,
+    "fw": 646,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/glowmoth_sig.webp"
+   },
+   "thumb": "assets/creatures/glowmoth_thumb.webp"
+  },
+  "glowpuff": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 222.0,
+    "ay": 484.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 494,
+    "foot": 0.4,
+    "fw": 443,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowpuff_cheer.webp"
+   },
+   "idle": {
+    "ax": 199.0,
+    "ay": 455.8,
+    "cols": 3,
+    "dur": [
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667
+    ],
+    "fh": 462,
+    "foot": 0.2,
+    "fw": 400,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowpuff_idle.webp"
+   },
+   "oops": {
+    "ax": 215.1,
+    "ay": 452.0,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 458,
+    "foot": 0.0,
+    "fw": 426,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/glowpuff_oops.webp"
+   },
+   "sig": {
+    "ax": 225.6,
+    "ay": 465.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.34,
+     0.24,
+     0.2,
+     0.46,
+     0.26,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "3": "glow",
+     "4": "glow_peak"
+    },
+    "fh": 472,
+    "foot": -0.5,
+    "fw": 439,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/glowpuff_sig.webp"
+   },
+   "thumb": "assets/creatures/glowpuff_thumb.webp"
+  },
+  "hailcloud": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 285.6,
+    "ay": 523.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 531,
+    "foot": -0.3,
+    "fw": 565,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hailcloud_cheer.webp"
+   },
+   "idle": {
+    "ax": 301.9,
+    "ay": 462.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 469,
+    "foot": -0.5,
+    "fw": 572,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hailcloud_idle.webp"
+   },
+   "oops": {
+    "ax": 253.2,
+    "ay": 457.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 464,
+    "foot": -0.3,
+    "fw": 523,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hailcloud_oops.webp"
+   },
+   "sig": {
+    "ax": 269.7,
+    "ay": 504.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "zap",
+     "3": "frost",
+     "4": "shatter"
+    },
+    "fh": 622,
+    "foot": 0.2,
+    "fw": 579,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/hailcloud_sig.webp"
+   },
+   "thumb": "assets/creatures/hailcloud_thumb.webp"
+  },
+  "hearthcat": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 220.3,
+    "ay": 469.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 476,
+    "foot": -0.2,
+    "fw": 453,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hearthcat_cheer.webp"
+   },
+   "idle": {
+    "ax": 219.5,
+    "ay": 459.1,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 466,
+    "foot": -0.1,
+    "fw": 438,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hearthcat_idle.webp"
+   },
+   "oops": {
+    "ax": 226.1,
+    "ay": 440.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 447,
+    "foot": 0.2,
+    "fw": 447,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hearthcat_oops.webp"
+   },
+   "sig": {
+    "ax": 228.0,
+    "ay": 464.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak"
+    },
+    "fh": 470,
+    "foot": -0.3,
+    "fw": 463,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/hearthcat_sig.webp"
+   },
+   "thumb": "assets/creatures/hearthcat_thumb.webp"
+  },
+  "hootling": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 252.2,
+    "ay": 425.8,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 432,
+    "foot": 0.2,
+    "fw": 498,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hootling_cheer.webp"
+   },
+   "idle": {
+    "ax": 194.2,
+    "ay": 463.9,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 470,
+    "foot": 0.1,
+    "fw": 406,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hootling_idle.webp"
+   },
+   "oops": {
+    "ax": 216.6,
+    "ay": 447.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 454,
+    "foot": -0.4,
+    "fw": 442,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hootling_oops.webp"
+   },
+   "sig": {
+    "ax": 309.5,
+    "ay": 473.9,
+    "cols": 4,
+    "dur": [
+     0.1,
+     0.2,
+     0.14,
+     0.14,
+     0.24,
+     0.24,
+     0.18,
+     0.12
+    ],
+    "events": {
+     "2": "takeoff",
+     "3": "flap",
+     "4": "flap",
+     "6": "land"
+    },
+    "fh": 482,
+    "foot": 0.1,
+    "fw": 580,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/hootling_sig.webp"
+   },
+   "thumb": "assets/creatures/hootling_thumb.webp"
+  },
+  "hotspringcapy": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 368.6,
+    "ay": 469.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 501,
+    "foot": 0.4,
+    "fw": 656,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hotspringcapy_cheer.webp"
+   },
+   "idle": {
+    "ax": 253.3,
+    "ay": 468.8,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 475,
+    "foot": 0.2,
+    "fw": 504,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hotspringcapy_idle.webp"
+   },
+   "oops": {
+    "ax": 250.6,
+    "ay": 444.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 451,
+    "foot": -0.8,
+    "fw": 504,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/hotspringcapy_oops.webp"
+   },
+   "sig": {
+    "ax": 245.5,
+    "ay": 490.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "glow",
+     "3": "steam"
+    },
+    "fh": 497,
+    "foot": -0.3,
+    "fw": 500,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/hotspringcapy_sig.webp"
+   },
+   "thumb": "assets/creatures/hotspringcapy_thumb.webp"
+  },
+  "incensepot": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 231.8,
+    "ay": 459.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 465,
+    "foot": -0.2,
+    "fw": 461,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/incensepot_cheer.webp"
+   },
+   "idle": {
+    "ax": 160.9,
+    "ay": 458.3,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 464,
+    "foot": -0.3,
+    "fw": 327,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/incensepot_idle.webp"
+   },
+   "oops": {
+    "ax": 164.0,
+    "ay": 440.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 447,
+    "foot": -0.3,
+    "fw": 347,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/incensepot_oops.webp"
+   },
+   "sig": {
+    "ax": 218.9,
+    "ay": 452.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "petals",
+     "4": "fire"
+    },
+    "fh": 459,
+    "foot": 0.1,
+    "fw": 414,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/incensepot_sig.webp"
+   },
+   "thumb": "assets/creatures/incensepot_thumb.webp"
+  },
+  "kilntoad": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 250.6,
+    "ay": 479.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 486,
+    "foot": 0.8,
+    "fw": 521,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/kilntoad_cheer.webp"
+   },
+   "idle": {
+    "ax": 209.4,
+    "ay": 444.8,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 451,
+    "foot": 0.2,
+    "fw": 440,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/kilntoad_idle.webp"
+   },
+   "oops": {
+    "ax": 222.2,
+    "ay": 457.6,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 464,
+    "foot": 0.4,
+    "fw": 452,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/kilntoad_oops.webp"
+   },
+   "sig": {
+    "ax": 249.6,
+    "ay": 516.0,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak",
+     "4": "fire",
+     "5": "smoke"
+    },
+    "fh": 524,
+    "foot": -0.0,
+    "fw": 498,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/kilntoad_sig.webp"
+   },
+   "thumb": "assets/creatures/kilntoad_thumb.webp"
+  },
+  "lantern": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 183.7,
+    "ay": 241.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 479,
+    "foot": 204.7,
+    "fw": 370,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lantern_cheer.webp"
+   },
+   "idle": {
+    "ax": 173.4,
+    "ay": 247.3,
+    "cols": 3,
+    "dur": [
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667,
+     0.1667
+    ],
+    "fh": 468,
+    "foot": 207.7,
+    "fw": 346,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lantern_idle.webp"
+   },
+   "oops": {
+    "ax": 169.0,
+    "ay": 238.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 451,
+    "foot": 200.7,
+    "fw": 338,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lantern_oops.webp"
+   },
+   "sig": {
+    "ax": 187.7,
+    "ay": 241.6,
+    "cols": 4,
+    "dur": [
+     0.14,
+     0.22,
+     0.2,
+     0.5,
+     0.22,
+     0.18,
+     0.26,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak"
+    },
+    "fh": 458,
+    "foot": 204.4,
+    "fw": 374,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/lantern_sig.webp"
+   },
+   "thumb": "assets/creatures/lantern_thumb.webp"
+  },
+  "lavadillo": {
+   "bodyH": 371,
+   "cheer": {
+    "ax": 287.7,
+    "ay": 456.9,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 467,
+    "foot": 1.1,
+    "fw": 543,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lavadillo_cheer.webp"
+   },
+   "idle": {
+    "ax": 247.3,
+    "ay": 391.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 400,
+    "foot": 0.0,
+    "fw": 462,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lavadillo_idle.webp"
+   },
+   "oops": {
+    "ax": 234.0,
+    "ay": 409.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 415,
+    "foot": -0.3,
+    "fw": 466,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lavadillo_oops.webp"
+   },
+   "sig": {
+    "ax": 250.7,
+    "ay": 380.0,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "stomp",
+     "5": "fire",
+     "6": "smoke"
+    },
+    "fh": 395,
+    "foot": 0.0,
+    "fw": 627,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/lavadillo_sig.webp"
+   },
+   "thumb": "assets/creatures/lavadillo_thumb.webp"
+  },
+  "lavadrake": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 305.8,
+    "ay": 502.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 510,
+    "foot": -0.3,
+    "fw": 577,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lavadrake_cheer.webp"
+   },
+   "idle": {
+    "ax": 275.3,
+    "ay": 468.3,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 476,
+    "foot": -0.3,
+    "fw": 560,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lavadrake_idle.webp"
+   },
+   "oops": {
+    "ax": 281.4,
+    "ay": 456.1,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 466,
+    "foot": 0.9,
+    "fw": 543,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lavadrake_oops.webp"
+   },
+   "sig": {
+    "ax": 392.9,
+    "ay": 545.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "4": "fire",
+     "5": "stomp"
+    },
+    "fh": 555,
+    "foot": 0.1,
+    "fw": 713,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/lavadrake_sig.webp"
+   },
+   "thumb": "assets/creatures/lavadrake_thumb.webp"
+  },
+  "lotuslamp": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 227.1,
+    "ay": 475.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 482,
+    "foot": 0.7,
+    "fw": 452,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lotuslamp_cheer.webp"
+   },
+   "idle": {
+    "ax": 244.6,
+    "ay": 463.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 469,
+    "foot": -0.0,
+    "fw": 472,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lotuslamp_idle.webp"
+   },
+   "oops": {
+    "ax": 239.5,
+    "ay": 449.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 456,
+    "foot": 0.6,
+    "fw": 470,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/lotuslamp_oops.webp"
+   },
+   "sig": {
+    "ax": 250.4,
+    "ay": 485.2,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "petals"
+    },
+    "fh": 492,
+    "foot": 0.8,
+    "fw": 495,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/lotuslamp_sig.webp"
+   },
+   "thumb": "assets/creatures/lotuslamp_thumb.webp"
+  },
+  "mossturtle": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 277.9,
+    "ay": 453.5,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 459,
+    "foot": -0.5,
+    "fw": 549,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/mossturtle_cheer.webp"
+   },
+   "idle": {
+    "ax": 204.3,
+    "ay": 445.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 452,
+    "foot": 0.5,
+    "fw": 430,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/mossturtle_idle.webp"
+   },
+   "oops": {
+    "ax": 217.2,
+    "ay": 444.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 450,
+    "foot": -0.3,
+    "fw": 444,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/mossturtle_oops.webp"
+   },
+   "sig": {
+    "ax": 218.4,
+    "ay": 436.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak",
+     "5": "stomp"
+    },
+    "fh": 442,
+    "foot": -0.5,
+    "fw": 449,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/mossturtle_sig.webp"
+   },
+   "thumb": "assets/creatures/mossturtle_thumb.webp"
+  },
+  "neoneel": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 141.3,
+    "ay": 470.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 478,
+    "foot": 0.4,
+    "fw": 345,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/neoneel_cheer.webp"
+   },
+   "idle": {
+    "ax": 125.3,
+    "ay": 446.3,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 452,
+    "foot": -0.3,
+    "fw": 347,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/neoneel_idle.webp"
+   },
+   "oops": {
+    "ax": 129.3,
+    "ay": 433.1,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 439,
+    "foot": -0.1,
+    "fw": 322,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/neoneel_oops.webp"
+   },
+   "sig": {
+    "ax": 209.7,
+    "ay": 446.3,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "zap"
+    },
+    "fh": 452,
+    "foot": -0.3,
+    "fw": 407,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/neoneel_sig.webp"
+   },
+   "thumb": "assets/creatures/neoneel_thumb.webp"
+  },
+  "petalbat": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 275.6,
+    "ay": 475.7,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 484,
+    "foot": 0.3,
+    "fw": 586,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/petalbat_cheer.webp"
+   },
+   "idle": {
+    "ax": 312.0,
+    "ay": 456.4,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 464,
+    "foot": 0.6,
+    "fw": 600,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/petalbat_idle.webp"
+   },
+   "oops": {
+    "ax": 298.4,
+    "ay": 433.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 453,
+    "foot": 0.6,
+    "fw": 579,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/petalbat_oops.webp"
+   },
+   "sig": {
+    "ax": 302.7,
+    "ay": 487.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "petals",
+     "6": "land"
+    },
+    "fh": 518,
+    "foot": -0.1,
+    "fw": 639,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/petalbat_sig.webp"
+   },
+   "thumb": "assets/creatures/petalbat_thumb.webp"
+  },
+  "phoenixjelly": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 222.7,
+    "ay": 473.7,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 480,
+    "foot": 0.3,
+    "fw": 497,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/phoenixjelly_cheer.webp"
+   },
+   "idle": {
+    "ax": 269.6,
+    "ay": 456.2,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 463,
+    "foot": 0.8,
+    "fw": 500,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/phoenixjelly_idle.webp"
+   },
+   "oops": {
+    "ax": 224.9,
+    "ay": 433.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 439,
+    "foot": -0.3,
+    "fw": 491,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/phoenixjelly_oops.webp"
+   },
+   "sig": {
+    "ax": 272.7,
+    "ay": 446.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "glow",
+     "4": "fire",
+     "6": "land"
+    },
+    "fh": 453,
+    "foot": -0.6,
+    "fw": 550,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/phoenixjelly_sig.webp"
+   },
+   "thumb": "assets/creatures/phoenixjelly_thumb.webp"
+  },
+  "rockstar": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 203.1,
+    "ay": 466.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 472,
+    "foot": -0.2,
+    "fw": 484,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/rockstar_cheer.webp"
+   },
+   "idle": {
+    "ax": 151.4,
+    "ay": 458.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 464,
+    "foot": -0.5,
+    "fw": 373,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/rockstar_idle.webp"
+   },
+   "oops": {
+    "ax": 149.5,
+    "ay": 443.5,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 449,
+    "foot": -0.5,
+    "fw": 376,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/rockstar_oops.webp"
+   },
+   "sig": {
+    "ax": 176.2,
+    "ay": 463.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "charge",
+     "2": "zap",
+     "3": "shout",
+     "4": "stomp",
+     "5": "petals"
+    },
+    "fh": 469,
+    "foot": -0.1,
+    "fw": 464,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/rockstar_sig.webp"
+   },
+   "thumb": "assets/creatures/rockstar_thumb.webp"
+  },
+  "snowbunny": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 241.3,
+    "ay": 473.8,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 480,
+    "foot": -0.8,
+    "fw": 485,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/snowbunny_cheer.webp"
+   },
+   "idle": {
+    "ax": 223.9,
+    "ay": 445.6,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 452,
+    "foot": -0.6,
+    "fw": 468,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/snowbunny_idle.webp"
+   },
+   "oops": {
+    "ax": 223.2,
+    "ay": 449.1,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 455,
+    "foot": -0.1,
+    "fw": 465,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/snowbunny_oops.webp"
+   },
+   "sig": {
+    "ax": 225.0,
+    "ay": 468.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "glow_peak",
+     "4": "frost"
+    },
+    "fh": 475,
+    "foot": 0.2,
+    "fw": 462,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/snowbunny_sig.webp"
+   },
+   "thumb": "assets/creatures/snowbunny_thumb.webp"
+  },
+  "snowfawn": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 139.2,
+    "ay": 441.1,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 447,
+    "foot": -0.1,
+    "fw": 386,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/snowfawn_cheer.webp"
+   },
+   "idle": {
+    "ax": 122.1,
+    "ay": 445.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 451,
+    "foot": -0.0,
+    "fw": 277,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/snowfawn_idle.webp"
+   },
+   "oops": {
+    "ax": 135.9,
+    "ay": 441.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 448,
+    "foot": -0.4,
+    "fw": 315,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/snowfawn_oops.webp"
+   },
+   "sig": {
+    "ax": 188.4,
+    "ay": 451.6,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "petals",
+     "3": "frost"
+    },
+    "fh": 458,
+    "foot": -0.6,
+    "fw": 386,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/snowfawn_sig.webp"
+   },
+   "thumb": "assets/creatures/snowfawn_thumb.webp"
+  },
+  "staticpuff": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 245.0,
+    "ay": 481.3,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 488,
+    "foot": 0.7,
+    "fw": 493,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/staticpuff_cheer.webp"
+   },
+   "idle": {
+    "ax": 227.2,
+    "ay": 449.0,
+    "cols": 3,
+    "dur": [
+     0.125,
+     0.125,
+     0.125,
+     0.125,
+     0.125,
+     0.125
+    ],
+    "fh": 455,
+    "foot": 0.0,
+    "fw": 466,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/staticpuff_idle.webp"
+   },
+   "oops": {
+    "ax": 240.3,
+    "ay": 447.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 454,
+    "foot": 0.6,
+    "fw": 493,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/staticpuff_oops.webp"
+   },
+   "sig": {
+    "ax": 330.6,
+    "ay": 490.4,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.26,
+     0.22,
+     0.34,
+     0.2,
+     0.32,
+     0.22,
+     0.12
+    ],
+    "events": {
+     "2": "charge",
+     "3": "zap"
+    },
+    "fh": 505,
+    "foot": 0.6,
+    "fw": 647,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/staticpuff_sig.webp"
+   },
+   "thumb": "assets/creatures/staticpuff_thumb.webp"
+  },
+  "steamalpaca": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 249.7,
+    "ay": 435.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 441,
+    "foot": -0.6,
+    "fw": 408,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/steamalpaca_cheer.webp"
+   },
+   "idle": {
+    "ax": 133.8,
+    "ay": 453.7,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 460,
+    "foot": 0.3,
+    "fw": 296,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/steamalpaca_idle.webp"
+   },
+   "oops": {
+    "ax": 143.7,
+    "ay": 441.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 448,
+    "foot": 0.2,
+    "fw": 319,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/steamalpaca_oops.webp"
+   },
+   "sig": {
+    "ax": 219.5,
+    "ay": 440.2,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "glow",
+     "3": "steam"
+    },
+    "fh": 447,
+    "foot": 0.8,
+    "fw": 418,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/steamalpaca_sig.webp"
+   },
+   "thumb": "assets/creatures/steamalpaca_thumb.webp"
+  },
+  "steambun": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 316.5,
+    "ay": 650.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 660,
+    "foot": 0.4,
+    "fw": 627,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/steambun_cheer.webp"
+   },
+   "idle": {
+    "ax": 263.1,
+    "ay": 631.9,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 640,
+    "foot": 0.1,
+    "fw": 529,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/steambun_idle.webp"
+   },
+   "oops": {
+    "ax": 263.8,
+    "ay": 630.0,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 638,
+    "foot": 0.0,
+    "fw": 557,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/steambun_oops.webp"
+   },
+   "sig": {
+    "ax": 256.7,
+    "ay": 645.5,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "glow",
+     "3": "steam"
+    },
+    "fh": 654,
+    "foot": 0.5,
+    "fw": 512,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/steambun_sig.webp"
+   },
+   "thumb": "assets/creatures/steambun_thumb.webp"
+  },
+  "sunflowercub": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 255.0,
+    "ay": 443.6,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 450,
+    "foot": 0.4,
+    "fw": 471,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/sunflowercub_cheer.webp"
+   },
+   "idle": {
+    "ax": 178.6,
+    "ay": 445.1,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 451,
+    "foot": -0.1,
+    "fw": 370,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/sunflowercub_idle.webp"
+   },
+   "oops": {
+    "ax": 177.2,
+    "ay": 445.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 451,
+    "foot": -0.3,
+    "fw": 365,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/sunflowercub_oops.webp"
+   },
+   "sig": {
+    "ax": 212.8,
+    "ay": 443.7,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "petals"
+    },
+    "fh": 450,
+    "foot": 0.3,
+    "fw": 437,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/sunflowercub_sig.webp"
+   },
+   "thumb": "assets/creatures/sunflowercub_thumb.webp"
+  },
+  "thunderanky": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 358.3,
+    "ay": 559.1,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 569,
+    "foot": 0.9,
+    "fw": 728,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderanky_cheer.webp"
+   },
+   "idle": {
+    "ax": 252.1,
+    "ay": 455.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 463,
+    "foot": -0.0,
+    "fw": 647,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderanky_idle.webp"
+   },
+   "oops": {
+    "ax": 251.2,
+    "ay": 449.9,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 459,
+    "foot": 0.1,
+    "fw": 630,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderanky_oops.webp"
+   },
+   "sig": {
+    "ax": 435.0,
+    "ay": 525.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "charge",
+     "2": "stomp",
+     "3": "shout",
+     "4": "fire",
+     "5": "smoke"
+    },
+    "fh": 534,
+    "foot": 0.2,
+    "fw": 806,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/thunderanky_sig.webp"
+   },
+   "thumb": "assets/creatures/thunderanky_thumb.webp"
+  },
+  "thunderchick": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 200.4,
+    "ay": 451.9,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 458,
+    "foot": 0.1,
+    "fw": 400,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderchick_cheer.webp"
+   },
+   "idle": {
+    "ax": 184.9,
+    "ay": 462.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 470,
+    "foot": -0.5,
+    "fw": 378,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderchick_idle.webp"
+   },
+   "oops": {
+    "ax": 174.6,
+    "ay": 428.2,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 434,
+    "foot": -0.2,
+    "fw": 380,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderchick_oops.webp"
+   },
+   "sig": {
+    "ax": 228.6,
+    "ay": 440.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "zap",
+     "5": "land"
+    },
+    "fh": 448,
+    "foot": -0.1,
+    "fw": 459,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/thunderchick_sig.webp"
+   },
+   "thumb": "assets/creatures/thunderchick_thumb.webp"
+  },
+  "thunderrhino": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 263.7,
+    "ay": 515.8,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 525,
+    "foot": 0.2,
+    "fw": 548,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderrhino_cheer.webp"
+   },
+   "idle": {
+    "ax": 189.8,
+    "ay": 445.1,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 452,
+    "foot": -0.1,
+    "fw": 527,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderrhino_idle.webp"
+   },
+   "oops": {
+    "ax": 219.0,
+    "ay": 436.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 444,
+    "foot": 0.2,
+    "fw": 497,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderrhino_oops.webp"
+   },
+   "sig": {
+    "ax": 250.8,
+    "ay": 484.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "charge",
+     "3": "stomp",
+     "4": "shout",
+     "5": "zap"
+    },
+    "fh": 533,
+    "foot": 0.2,
+    "fw": 551,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/thunderrhino_sig.webp"
+   },
+   "thumb": "assets/creatures/thunderrhino_thumb.webp"
+  },
+  "thundertotem": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 240.1,
+    "ay": 445.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 451,
+    "foot": -0.2,
+    "fw": 466,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thundertotem_cheer.webp"
+   },
+   "idle": {
+    "ax": 239.6,
+    "ay": 453.0,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 460,
+    "foot": 1.0,
+    "fw": 469,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thundertotem_idle.webp"
+   },
+   "oops": {
+    "ax": 220.1,
+    "ay": 433.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 440,
+    "foot": 0.7,
+    "fw": 434,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thundertotem_oops.webp"
+   },
+   "sig": {
+    "ax": 248.8,
+    "ay": 449.0,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "shout",
+     "4": "zap",
+     "5": "stomp"
+    },
+    "fh": 456,
+    "foot": 1.0,
+    "fw": 495,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/thundertotem_sig.webp"
+   },
+   "thumb": "assets/creatures/thundertotem_thumb.webp"
+  },
+  "thunderwalrus": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 237.5,
+    "ay": 473.8,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 480,
+    "foot": 0.2,
+    "fw": 481,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderwalrus_cheer.webp"
+   },
+   "idle": {
+    "ax": 203.8,
+    "ay": 444.7,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 451,
+    "foot": 0.3,
+    "fw": 425,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderwalrus_idle.webp"
+   },
+   "oops": {
+    "ax": 198.7,
+    "ay": 451.8,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 458,
+    "foot": 0.2,
+    "fw": 416,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/thunderwalrus_oops.webp"
+   },
+   "sig": {
+    "ax": 214.0,
+    "ay": 434.9,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "charge",
+     "3": "shout",
+     "4": "frost",
+     "5": "stomp"
+    },
+    "fh": 441,
+    "foot": 0.1,
+    "fw": 459,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/thunderwalrus_sig.webp"
+   },
+   "thumb": "assets/creatures/thunderwalrus_thumb.webp"
+  },
+  "trumpetbloom": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 207.9,
+    "ay": 508.9,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 516,
+    "foot": 0.1,
+    "fw": 417,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/trumpetbloom_cheer.webp"
+   },
+   "idle": {
+    "ax": 180.0,
+    "ay": 448.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 455,
+    "foot": 0.5,
+    "fw": 366,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/trumpetbloom_idle.webp"
+   },
+   "oops": {
+    "ax": 175.2,
+    "ay": 427.9,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 433,
+    "foot": 0.1,
+    "fw": 357,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/trumpetbloom_oops.webp"
+   },
+   "sig": {
+    "ax": 268.6,
+    "ay": 455.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "zap",
+     "3": "shout",
+     "4": "petals"
+    },
+    "fh": 462,
+    "foot": -0.1,
+    "fw": 530,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/trumpetbloom_sig.webp"
+   },
+   "thumb": "assets/creatures/trumpetbloom_thumb.webp"
+  },
+  "volcanojelly": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 237.1,
+    "ay": 489.5,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 496,
+    "foot": 0.5,
+    "fw": 472,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/volcanojelly_cheer.webp"
+   },
+   "idle": {
+    "ax": 210.1,
+    "ay": 476.5,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 483,
+    "foot": -0.5,
+    "fw": 415,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/volcanojelly_idle.webp"
+   },
+   "oops": {
+    "ax": 213.3,
+    "ay": 507.3,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 514,
+    "foot": -0.3,
+    "fw": 433,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/volcanojelly_oops.webp"
+   },
+   "sig": {
+    "ax": 223.0,
+    "ay": 536.1,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "glow",
+     "3": "fire",
+     "4": "zap",
+     "5": "smoke"
+    },
+    "fh": 543,
+    "foot": -0.1,
+    "fw": 452,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/volcanojelly_sig.webp"
+   },
+   "thumb": "assets/creatures/volcanojelly_thumb.webp"
+  },
+  "voltbeetle": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 321.6,
+    "ay": 519.0,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 527,
+    "foot": 0.0,
+    "fw": 739,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/voltbeetle_cheer.webp"
+   },
+   "idle": {
+    "ax": 227.6,
+    "ay": 447.8,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 456,
+    "foot": 0.2,
+    "fw": 569,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/voltbeetle_idle.webp"
+   },
+   "oops": {
+    "ax": 254.2,
+    "ay": 440.5,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 449,
+    "foot": 0.5,
+    "fw": 613,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/voltbeetle_oops.webp"
+   },
+   "sig": {
+    "ax": 268.9,
+    "ay": 463.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "2": "charge",
+     "3": "glow",
+     "4": "zap"
+    },
+    "fh": 472,
+    "foot": 0.2,
+    "fw": 645,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/voltbeetle_sig.webp"
+   },
+   "thumb": "assets/creatures/voltbeetle_thumb.webp"
+  },
+  "zapjelly": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 240.9,
+    "ay": 498.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 506,
+    "foot": -0.2,
+    "fw": 475,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/zapjelly_cheer.webp"
+   },
+   "idle": {
+    "ax": 236.4,
+    "ay": 446.0,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "fh": 453,
+    "foot": 0.0,
+    "fw": 445,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/zapjelly_idle.webp"
+   },
+   "oops": {
+    "ax": 199.1,
+    "ay": 436.7,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 443,
+    "foot": 0.3,
+    "fw": 405,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/zapjelly_oops.webp"
+   },
+   "sig": {
+    "ax": 279.9,
+    "ay": 463.3,
+    "cols": 4,
+    "dur": [
+     0.1,
+     0.22,
+     0.2,
+     0.34,
+     0.22,
+     0.26,
+     0.16,
+     0.12
+    ],
+    "events": {
+     "1": "charge",
+     "3": "zap",
+     "5": "smoke"
+    },
+    "fh": 474,
+    "foot": 0.7,
+    "fw": 534,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/zapjelly_sig.webp"
+   },
+   "thumb": "assets/creatures/zapjelly_thumb.webp"
+  },
+  "zapkite": {
+   "bodyH": 440,
+   "cheer": {
+    "ax": 162.8,
+    "ay": 456.2,
+    "cols": 3,
+    "dur": [
+     0.08,
+     0.12,
+     0.14,
+     0.3,
+     0.14,
+     0.4
+    ],
+    "events": {
+     "2": "hop",
+     "4": "land"
+    },
+    "fh": 463,
+    "foot": 0.8,
+    "fw": 325,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/zapkite_cheer.webp"
+   },
+   "idle": {
+    "ax": 159.6,
+    "ay": 445.4,
+    "cols": 3,
+    "dur": [
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429,
+     0.1429
+    ],
+    "fh": 452,
+    "foot": 0.6,
+    "fw": 330,
+    "loop": true,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/zapkite_idle.webp"
+   },
+   "oops": {
+    "ax": 155.6,
+    "ay": 449.4,
+    "cols": 3,
+    "dur": [
+     0.1,
+     0.22,
+     0.3,
+     0.36,
+     0.26,
+     0.4
+    ],
+    "events": {
+     "2": "mishap",
+     "3": "mishap2"
+    },
+    "fh": 456,
+    "foot": 0.6,
+    "fw": 336,
+    "loop": false,
+    "n": 6,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "src": "assets/creatures/zapkite_oops.webp"
+   },
+   "sig": {
+    "ax": 173.4,
+    "ay": 451.8,
+    "cols": 4,
+    "dur": [
+     0.12,
+     0.2,
+     0.22,
+     0.32,
+     0.26,
+     0.24,
+     0.2,
+     0.14
+    ],
+    "events": {
+     "1": "takeoff",
+     "2": "flap",
+     "3": "zap",
+     "5": "land"
+    },
+    "fh": 458,
+    "foot": 0.2,
+    "fw": 351,
+    "loop": false,
+    "n": 8,
+    "order": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "src": "assets/creatures/zapkite_sig.webp"
+   },
+   "thumb": "assets/creatures/zapkite_thumb.webp"
+  }
+ },
+ "decals": {
+  "burnt": {
+   "h": 300,
+   "src": "assets/decal/burnt.webp",
+   "w": 259
+  },
+  "frost": {
+   "h": 228,
+   "src": "assets/decal/frost.webp",
+   "w": 300
+  },
+  "fur": {
+   "h": 249,
+   "src": "assets/decal/fur.webp",
+   "w": 300
+  },
+  "goo": {
+   "h": 278,
+   "src": "assets/decal/goo.webp",
+   "w": 300
+  }
+ },
+ "ext": {
+  "clingy": {
+   "h": 235,
+   "src": "assets/ext/clingy.webp",
+   "w": 256
+  },
+  "electric": {
+   "h": 256,
+   "src": "assets/ext/electric.webp",
+   "w": 243
+  },
+  "fragrant": {
+   "h": 256,
+   "src": "assets/ext/fragrant.webp",
+   "w": 190
+  },
+  "noisy": {
+   "h": 192,
+   "src": "assets/ext/noisy.webp",
+   "w": 256
+  },
+  "petal": {
+   "h": 242,
+   "src": "assets/ext/petal.webp",
+   "w": 256
+  },
+  "rock": {
+   "h": 256,
+   "src": "assets/ext/rock.webp",
+   "w": 249
+  },
+  "storm": {
+   "h": 256,
+   "src": "assets/ext/storm.webp",
+   "w": 233
+  },
+  "sturdy": {
+   "h": 229,
+   "src": "assets/ext/sturdy.webp",
+   "w": 256
+  }
+ },
+ "fx": {
+  "feather": {
+   "h": 157,
+   "src": "assets/fx/feather.webp",
+   "w": 180
+  },
+  "fireball": {
+   "h": 121,
+   "src": "assets/fx/fireball.webp",
+   "w": 180
+  },
+  "frost_breath": {
+   "h": 122,
+   "src": "assets/fx/frost_breath.webp",
+   "w": 180
+  },
+  "fur": {
+   "h": 142,
+   "src": "assets/fx/fur.webp",
+   "w": 180
+  },
+  "goo": {
+   "h": 142,
+   "src": "assets/fx/goo.webp",
+   "w": 180
+  },
+  "ice_bits": {
+   "h": 162,
+   "src": "assets/fx/ice_bits.webp",
+   "w": 180
+  },
+  "ice_shard": {
+   "h": 180,
+   "src": "assets/fx/ice_shard.webp",
+   "w": 170
+  },
+  "smoke_grey": {
+   "h": 169,
+   "src": "assets/fx/smoke_grey.webp",
+   "w": 180
+  },
+  "smoke_lilac": {
+   "h": 172,
+   "src": "assets/fx/smoke_lilac.webp",
+   "w": 180
+  },
+  "smoke_white": {
+   "h": 166,
+   "src": "assets/fx/smoke_white.webp",
+   "w": 180
+  },
+  "sparkle": {
+   "h": 180,
+   "src": "assets/fx/sparkle.webp",
+   "w": 175
+  },
+  "splash": {
+   "h": 156,
+   "src": "assets/fx/splash.webp",
+   "w": 180
+  }
+ },
+ "loc": {
+  "astronomer": {
+   "h": 683,
+   "src": "assets/bg/loc_astronomer.webp",
+   "w": 1024
+  },
+  "catlady": {
+   "h": 683,
+   "src": "assets/bg/loc_catlady.webp",
+   "w": 1024
+  },
+  "courier": {
+   "h": 683,
+   "src": "assets/bg/loc_courier.webp",
+   "w": 1024
+  },
+  "curtain": {
+   "h": 683,
+   "src": "assets/bg/loc_curtain.webp",
+   "w": 1024
+  },
+  "granny": {
+   "h": 683,
+   "src": "assets/bg/loc_granny.webp",
+   "w": 1024
+  },
+  "grill": {
+   "h": 683,
+   "src": "assets/bg/loc_grill.webp",
+   "w": 1024
+  },
+  "icecream": {
+   "h": 683,
+   "src": "assets/bg/loc_icecream.webp",
+   "w": 1024
+  },
+  "lulu": {
+   "h": 683,
+   "src": "assets/bg/loc_lulu.webp",
+   "w": 1024
+  },
+  "party": {
+   "h": 683,
+   "src": "assets/bg/loc_party.webp",
+   "w": 1024
+  },
+  "polar": {
+   "h": 683,
+   "src": "assets/bg/loc_polar.webp",
+   "w": 1024
+  },
+  "postmaster": {
+   "h": 683,
+   "src": "assets/bg/loc_postmaster.webp",
+   "w": 1024
+  },
+  "watchman": {
+   "h": 683,
+   "src": "assets/bg/loc_watchman.webp",
+   "w": 1024
+  }
+ },
+ "materials": {
+  "feather": {
+   "h": 256,
+   "src": "assets/mat/feather.webp",
+   "w": 256
+  },
+  "fire": {
+   "h": 256,
+   "src": "assets/mat/fire.webp",
+   "w": 240
+  },
+  "fluff": {
+   "h": 250,
+   "src": "assets/mat/fluff.webp",
+   "w": 256
+  },
+  "ice": {
+   "h": 256,
+   "src": "assets/mat/ice.webp",
+   "w": 235
+  },
+  "moss": {
+   "h": 256,
+   "src": "assets/mat/moss.webp",
+   "w": 254
+  },
+  "slime": {
+   "h": 256,
+   "src": "assets/mat/slime.webp",
+   "w": 251
+  }
+ },
+ "mess": {
+  "blazegriffin": {
+   "h": 286,
+   "src": "assets/mess/blazegriffin.webp",
+   "w": 300
+  },
+  "blizzardseal": {
+   "h": 230,
+   "src": "assets/mess/blizzardseal.webp",
+   "w": 300
+  },
+  "bloomgoo": {
+   "h": 244,
+   "src": "assets/mess/bloomgoo.webp",
+   "w": 300
+  },
+  "bloomhummer": {
+   "h": 243,
+   "src": "assets/mess/bloomhummer.webp",
+   "w": 300
+  },
+  "bloomlion": {
+   "h": 244,
+   "src": "assets/mess/bloomlion.webp",
+   "w": 300
+  },
+  "bloompiggy": {
+   "h": 274,
+   "src": "assets/mess/bloompiggy.webp",
+   "w": 300
+  },
+  "bloomsnail": {
+   "h": 260,
+   "src": "assets/mess/bloomsnail.webp",
+   "w": 300
+  },
+  "blossomcone": {
+   "h": 300,
+   "src": "assets/mess/blossomcone.webp",
+   "w": 298
+  },
+  "budhedgehog": {
+   "h": 292,
+   "src": "assets/mess/budhedgehog.webp",
+   "w": 300
+  },
+  "bulblamb": {
+   "h": 268,
+   "src": "assets/mess/bulblamb.webp",
+   "w": 300
+  },
+  "candleslime": {
+   "h": 245,
+   "src": "assets/mess/candleslime.webp",
+   "w": 300
+  },
+  "cheerpom": {
+   "h": 293,
+   "src": "assets/mess/cheerpom.webp",
+   "w": 300
+  },
+  "crackerraccoon": {
+   "h": 270,
+   "src": "assets/mess/crackerraccoon.webp",
+   "w": 300
+  },
+  "dandelion": {
+   "h": 265,
+   "src": "assets/mess/dandelion.webp",
+   "w": 300
+  },
+  "ember": {
+   "h": 300,
+   "src": "assets/mess/ember.webp",
+   "w": 299
+  },
+  "fireflyjelly": {
+   "h": 236,
+   "src": "assets/mess/fireflyjelly.webp",
+   "w": 300
+  },
+  "firerose": {
+   "h": 298,
+   "src": "assets/mess/firerose.webp",
+   "w": 300
+  },
+  "flametail": {
+   "h": 300,
+   "src": "assets/mess/flametail.webp",
+   "w": 289
+  },
+  "flan": {
+   "h": 294,
+   "src": "assets/mess/flan.webp",
+   "w": 300
+  },
+  "frostbutterfly": {
+   "h": 247,
+   "src": "assets/mess/frostbutterfly.webp",
+   "w": 300
+  },
+  "frostglider": {
+   "h": 211,
+   "src": "assets/mess/frostglider.webp",
+   "w": 300
+  },
+  "frostgoo": {
+   "h": 242,
+   "src": "assets/mess/frostgoo.webp",
+   "w": 300
+  },
+  "frostkoala": {
+   "h": 254,
+   "src": "assets/mess/frostkoala.webp",
+   "w": 300
+  },
+  "frostpangolin": {
+   "h": 220,
+   "src": "assets/mess/frostpangolin.webp",
+   "w": 300
+  },
+  "frostpuff": {
+   "h": 286,
+   "src": "assets/mess/frostpuff.webp",
+   "w": 300
+  },
+  "frostpuffin": {
+   "h": 251,
+   "src": "assets/mess/frostpuffin.webp",
+   "w": 300
+  },
+  "gargoyle": {
+   "h": 249,
+   "src": "assets/mess/gargoyle.webp",
+   "w": 300
+  },
+  "geodecrab": {
+   "h": 271,
+   "src": "assets/mess/geodecrab.webp",
+   "w": 300
+  },
+  "glowmanta": {
+   "h": 188,
+   "src": "assets/mess/glowmanta.webp",
+   "w": 300
+  },
+  "glowmochi": {
+   "h": 239,
+   "src": "assets/mess/glowmochi.webp",
+   "w": 300
+  },
+  "glowmoth": {
+   "h": 232,
+   "src": "assets/mess/glowmoth.webp",
+   "w": 300
+  },
+  "glowpuff": {
+   "h": 293,
+   "src": "assets/mess/glowpuff.webp",
+   "w": 300
+  },
+  "hailcloud": {
+   "h": 251,
+   "src": "assets/mess/hailcloud.webp",
+   "w": 300
+  },
+  "hearthcat": {
+   "h": 249,
+   "src": "assets/mess/hearthcat.webp",
+   "w": 300
+  },
+  "hootling": {
+   "h": 271,
+   "src": "assets/mess/hootling.webp",
+   "w": 300
+  },
+  "hotspringcapy": {
+   "h": 248,
+   "src": "assets/mess/hotspringcapy.webp",
+   "w": 300
+  },
+  "incensepot": {
+   "h": 250,
+   "src": "assets/mess/incensepot.webp",
+   "w": 300
+  },
+  "kilntoad": {
+   "h": 279,
+   "src": "assets/mess/kilntoad.webp",
+   "w": 300
+  },
+  "lantern": {
+   "h": 259,
+   "src": "assets/mess/lantern.webp",
+   "w": 300
+  },
+  "lavadillo": {
+   "h": 300,
+   "src": "assets/mess/lavadillo.webp",
+   "w": 299
+  },
+  "lavadrake": {
+   "h": 230,
+   "src": "assets/mess/lavadrake.webp",
+   "w": 300
+  },
+  "lotuslamp": {
+   "h": 268,
+   "src": "assets/mess/lotuslamp.webp",
+   "w": 300
+  },
+  "mossturtle": {
+   "h": 271,
+   "src": "assets/mess/mossturtle.webp",
+   "w": 300
+  },
+  "neoneel": {
+   "h": 277,
+   "src": "assets/mess/neoneel.webp",
+   "w": 300
+  },
+  "petalbat": {
+   "h": 295,
+   "src": "assets/mess/petalbat.webp",
+   "w": 300
+  },
+  "phoenixjelly": {
+   "h": 300,
+   "src": "assets/mess/phoenixjelly.webp",
+   "w": 288
+  },
+  "rockstar": {
+   "h": 295,
+   "src": "assets/mess/rockstar.webp",
+   "w": 300
+  },
+  "snowbunny": {
+   "h": 253,
+   "src": "assets/mess/snowbunny.webp",
+   "w": 300
+  },
+  "snowfawn": {
+   "h": 222,
+   "src": "assets/mess/snowfawn.webp",
+   "w": 300
+  },
+  "staticpuff": {
+   "h": 300,
+   "src": "assets/mess/staticpuff.webp",
+   "w": 295
+  },
+  "steamalpaca": {
+   "h": 270,
+   "src": "assets/mess/steamalpaca.webp",
+   "w": 300
+  },
+  "steambun": {
+   "h": 300,
+   "src": "assets/mess/steambun.webp",
+   "w": 276
+  },
+  "sunflowercub": {
+   "h": 260,
+   "src": "assets/mess/sunflowercub.webp",
+   "w": 300
+  },
+  "thunderanky": {
+   "h": 197,
+   "src": "assets/mess/thunderanky.webp",
+   "w": 300
+  },
+  "thunderchick": {
+   "h": 300,
+   "src": "assets/mess/thunderchick.webp",
+   "w": 290
+  },
+  "thunderrhino": {
+   "h": 254,
+   "src": "assets/mess/thunderrhino.webp",
+   "w": 300
+  },
+  "thundertotem": {
+   "h": 300,
+   "src": "assets/mess/thundertotem.webp",
+   "w": 250
+  },
+  "thunderwalrus": {
+   "h": 263,
+   "src": "assets/mess/thunderwalrus.webp",
+   "w": 300
+  },
+  "trumpetbloom": {
+   "h": 263,
+   "src": "assets/mess/trumpetbloom.webp",
+   "w": 300
+  },
+  "volcanojelly": {
+   "h": 296,
+   "src": "assets/mess/volcanojelly.webp",
+   "w": 300
+  },
+  "voltbeetle": {
+   "h": 238,
+   "src": "assets/mess/voltbeetle.webp",
+   "w": 300
+  },
+  "zapjelly": {
+   "h": 272,
+   "src": "assets/mess/zapjelly.webp",
+   "w": 300
+  },
+  "zapkite": {
+   "h": 300,
+   "src": "assets/mess/zapkite.webp",
+   "w": 291
+  }
+ },
+ "props": {
+  "cauldron": {
+   "h": 634,
+   "src": "assets/props/cauldron.webp",
+   "w": 720
+  }
+ },
+ "traits": {
+  "active": {
+   "h": 128,
+   "src": "assets/trait/active.webp",
+   "w": 118
+  },
+  "cold": {
+   "h": 128,
+   "src": "assets/trait/cold.webp",
+   "w": 120
+  },
+  "fire": {
+   "h": 128,
+   "src": "assets/trait/fire.webp",
+   "w": 120
+  },
+  "fluffy": {
+   "h": 114,
+   "src": "assets/trait/fluffy.webp",
+   "w": 128
+  },
+  "fly": {
+   "h": 127,
+   "src": "assets/trait/fly.webp",
+   "w": 128
+  },
+  "glow": {
+   "h": 128,
+   "src": "assets/trait/glow.webp",
+   "w": 127
+  },
+  "quiet": {
+   "h": 128,
+   "src": "assets/trait/quiet.webp",
+   "w": 126
+  },
+  "soft": {
+   "h": 80,
+   "src": "assets/trait/soft.webp",
+   "w": 128
+  }
+ }
+}
